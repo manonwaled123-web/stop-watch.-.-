@@ -1,4 +1,4 @@
-const CACHE_NAME = "noor-stopwatch-v2-install-gate";
+const CACHE_NAME = "tartil-v1";
 const APP_FILES = [
   "./",
   "./index.html",
